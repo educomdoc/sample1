@@ -1,0 +1,397 @@
+import { FAQItem, PackingItem, ProgramItem, TimelineItem } from '../types';
+import hotelImage from '../assets/images/regenerated_image_1789952814992.jpg';
+
+export const RETREAT_INFO = {
+  companyName: '도레이첨단소재',
+  companyNameEn: 'TORAY Advanced Materials Korea',
+  courseName: '부드럽 과정',
+  slogan: '부부가 함께 더 부드럽게 성장하는 시간',
+  subSlogan: '현장의 땀방울을 지켜준 소중한 동반자와 함께 떠나는 1박 2일 프리미엄 힐링 리트릿',
+  targetAudience: '전사 현장 반장 약200명 [부부동반]',
+  locationOverview: '군위 사유원 & 경주 힐튼호텔',
+  baseHotel: '경주 힐튼 호텔 (5성급)',
+  registrationDateNotice: '추후 사내 인트라넷을 통해 공지 예정',
+  lotteryDateNotice: '사내 인트라넷 공지 및 대상자 개별 안내',
+  videoUrl: 'https://youtu.be/I97i1Nhvenk',
+};
+
+export const PROGRAMS_DATA: ProgramItem[] = [
+  {
+    id: 'sayuwon',
+    name: '사유원',
+    nameEn: 'Sayuwon',
+    category: '자연과 건축, 그리고 쉼이 하나 되는 곳',
+    shortDescription: '10만 평 숲과 세계적 거장의 건축이 건네는 깊은 쉼과 사유',
+    description:
+      '사유원(思惟園)은 대구 군위 팔공산 자락 10만 평 부지에 조성된 세계적인 수목원이자 사유의 정원입니다. 프리츠커상 수상 건축가 알바로 시자(Álvaro Siza), 승효상, 최욱 등 세계적 건축가들이 빚어낸 건축물과 수천 그루의 모과나무, 배롱나무 정원이 조화롭게 어우러져 있습니다. 일상의 소음을 내려놓고 배우자의 손을 꼭 쥐며 서로의 호흡에 귀 기울이는 특별한 힐링을 선사합니다.',
+    locationName: '대구 군위군 부계면',
+    address: '대구광역시 군위군 부계면 치산효령로 1150',
+    roadAddress: '군위 팔공산자락 사유원 정문',
+    estimatedTime: '약 3시간 30분 소요 (09:00 ~ 12:30)',
+    day: 'Day 1',
+    scheduleSlot: '09:00 ~ 12:30',
+    highlights: [
+      '알바로 시자의 걸작 ‘소요헌(逍遙軒)’과 ‘소대(巢臺)’ 조망',
+      '천년의 세월을 품은 모과나무 정원 ‘풍설기천년(風雪幾千年)’ 고요 산책',
+      '물의 정원 ‘명정(冥亭)’에서 진행되는 부부 마인드풀니스 침묵 걷기',
+      '자연과 현대 건축이 빚어낸 평온한 숲길에서 즐기는 힐링 산책',
+    ],
+    coupleActivity: '부부 숲길 동행 걷기 & "서로에게 건네는 따뜻한 한마디" 사유 명상',
+    tips: [
+      '경사로와 흙길, 돌길이 자연 그대로 보존되어 있어 반드시 편안한 트레킹화/운동화를 착용하셔야 합니다.',
+      '정원 내에서는 큰 소리의 대화나 통화를 지양하고 온전한 자연의 소리에 집중해 주세요.',
+    ],
+    tags: ['사유원', '알바로시자', '명상산책', '수목원', '자연건축'],
+    imageUrl: '/assets/사유원.jpg',
+    fallbackUrl: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80',
+    mapKakaoUrl: 'https://map.kakao.com/?q=군위+사유원',
+    mapNaverUrl: 'https://map.naver.com/v5/search/군위사유원',
+  },
+  {
+    id: 'hwabon-station',
+    name: '화본역 & 엄마아빠 옛날옛적에',
+    nameEn: 'Hwabon Station & Memory Village',
+    category: '감성 간이역 & 추억 여행',
+    shortDescription: '세월이 멈춘 듯 평온한 가장 아름다운 간이역에서의 추억 소환',
+    description:
+      '화본역은 1930년대 지어져 대한민국에서 가장 아름다운 간이역으로 꼽히는 명소입니다. 옛 철길과 증기기관차 시절의 25m 급수탑이 그대로 보존되어 있어 부부가 옛 시절의 추억을 소환하고 정겨운 사진을 남길 수 있습니다. 역 인근의 옛 산성중학교 폐교를 리모델링한 ‘엄마 아빠 어렸을 적에’ 테마거리(옛 교실, 다방, 만화방, 문방구)에서 어린 시절의 아기자기한 감성을 함께 나누며 여유로운 오후를 즐깁니다.',
+    locationName: '대구 군위군 산성면',
+    address: '대구광역시 군위군 산성면 산성가음로 711-9 (화본리 1224-1)',
+    roadAddress: '군위 화본마을 철길 및 급수탑 일원',
+    estimatedTime: '약 1시간 소요 (14:30 ~ 15:30)',
+    day: 'Day 1',
+    scheduleSlot: '14:30 ~ 15:30',
+    highlights: [
+      '국내에서 가장 아름다운 네티즌 선정 간이역 역사(驛舍) 관람',
+      '높이 25m의 웅장한 옛 증기기관차 급수탑 내부 벽화 및 철길 산책로',
+      '옛 교실·다방·문방구 골목을 재현한 ‘엄마아빠 어렸을 적에’ 추억 거리 탐방',
+      '부부의 옛 시절을 추억하는 레트로 포토 스팟 및 감성 스냅 사진 촬영',
+    ],
+    coupleActivity: '부부 레트로 분위기 촬영 & 추억 만들기',
+    tips: [
+      '철길 주변 자갈길이 있어 굽 높은 구두보다는 걷기 편한 단화나 스니커즈를 추천합니다.',
+      '급수탑 내부의 빛내림 현상이 매우 아름다워 햇살이 비칠 때 감성적인 사진을 남겨보세요.',
+      '엄마아빠 옛날옛적에 테마거리에서 기념사진을 남겨보세요.',
+    ],
+    tags: ['간이역', '레트로', '철길포토존', '급수탑', '추억산책'],
+    imageUrl: '/assets/화본역.jpg',
+    fallbackUrl: 'https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=1200&q=80',
+    mapKakaoUrl: 'https://map.kakao.com/?q=화본역',
+    mapNaverUrl: 'https://map.naver.com/v5/search/화본역',
+  },
+  {
+    id: 'hilton-gyeongju',
+    name: '경주 힐튼 호텔',
+    nameEn: 'Hilton Gyeongju',
+    category: '5성급 특급 호텔 숙박 & 만찬',
+    shortDescription: '보문호수의 평온함과 품격 있는 만찬이 머무는 특급 휴식',
+    description:
+      '경주를 대표하는 최고급 5성급 호텔인 경주 힐튼 호텔에서 하룻밤의 럭셔리한 휴식을 즐깁니다. 편안하고 아늑한 디럭스 객실, 헬스장과 실내 수영장 부대시설, 그리고 도레이첨단소재 부드럽 과정을 위해 엄선된 특선 디너 만찬 코스가 준비되어 있습니다. 저녁 만찬 후에는 부부의 시간을 밝혀줄 로맨틱 와인과 함께 보문호수 달빛 산책을 즐기실 수 있습니다.',
+    locationName: '경북 경주시 신평동 (보문단지)',
+    address: '경상북도 경주시 보문로 484-7 (신평동 370)',
+    roadAddress: '보문관광단지 내 경주 힐튼 호텔',
+    estimatedTime: '체크인 16:30 ~ 익일 체크아웃 09:00',
+    day: 'Day 1',
+    scheduleSlot: '16:30 ~ 익일 09:00',
+    highlights: [
+      '편안한 휴식을 선사하는 디럭스 부부 전용 객실 (더블/트윈)',
+      '호텔 총주방장의 프리미엄 양식 디너 코스 및 도레이 특선 와인 페어링',
+      '부부의 마음을 전하는 "부드럽 토크 & 감사 카드 나눔" 감동 프로그램',
+      '호텔 헬스장 및 실내 수영장 이용 및 다음 날 아침 레이크사이드 인터내셔널 조식 뷔페',
+    ],
+    coupleActivity: '부부 힐링 디너 만찬, "고마워요 내 사랑" 편지 낭독, 보문호 호반 달빛 산책',
+    tips: [
+      '체크인 시 호텔 로비에 도레이첨단소재 전용 안내 데스크가 설치되어 객실 키와 환영 룸서비스 쿠폰을 전달드립니다.',
+      '저녁 만찬 시에는 너무 캐주얼한 트레이닝복보다는 단정한 스마트 캐주얼 복장을 권장합니다.',
+      '호텔 내 헬스장과 실내 수영장을 자유롭게 이용하실 수 있습니다.',
+    ],
+    tags: ['5성급호텔', '보문단지', '디너만찬', '실내수영장', '조식뷔페'],
+    imageUrl: hotelImage,
+    mapKakaoUrl: 'https://map.kakao.com/?q=경주힐튼호텔',
+    mapNaverUrl: 'https://map.naver.com/v5/search/경주힐튼호텔',
+  },
+  {
+    id: 'oar-museum',
+    name: '경주 감성 미술관',
+    nameEn: 'Gyeongju Art Museum',
+    category: '요가/명상 & 차담',
+    shortDescription: '자연과 예술의 빛이 어우러진 미술관에서의 감성 산책',
+    description:
+      '경주 보문단지 인근에 자리 잡은 감각적인 복합 문화공간인 미술관은 건축 그 자체로 하나의 예술품입니다. 자연광이 투과되는 전시장과 탁 트인 정원, 국내외 현대미술 작가들의 수준 높은 작품들이 전시되어 있습니다. 전문 해설과 함께 미술관을 관람하고, 부부가 서로의 느낌을 나누는 감성 티타임을 통해 일상에 신선한 영감을 불어넣습니다.',
+    locationName: '경북 경주시 천북남로',
+    address: '경상북도 경주시 천북남로 39-1 (천군동)',
+    roadAddress: '보문단지 인근 미술관 전시장',
+    estimatedTime: '약 2시간 30분 소요 (09:30 ~ 12:00)',
+    day: 'Day 2',
+    scheduleSlot: '09:30 ~ 12:00',
+    highlights: [
+      '도레이첨단소재 참가자 전용 프라이빗 도슨트 특별 해설 투어',
+      '자연광과 현대 건축이 빚어낸 빛의 갤러리 및 조각 야외 정원',
+      '미술관 테라스 카페에서 즐기는 스페셜티 커피 및 시그니처 디저트 브레이크',
+      '미술관 곳곳의 건축적 미학이 돋보이는 감성 포토존',
+    ],
+    coupleActivity: '도슨트와 함께하는 작품 감상 및 나를 돌보는 요가/명상 프로그램',
+    tips: [
+      '전시장 내부 작품 보호를 위해 플래시 촬영 및 음식물 반입은 제한됩니다.',
+    ],
+    tags: ['현대미술관', '도슨트투어', '건축미학', '감성카페', '포토스팟'],
+    imageUrl: '/assets/오아르.jpg',
+    fallbackUrl: 'https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80',
+    mapKakaoUrl: 'https://map.kakao.com/?q=경주미술관',
+    mapNaverUrl: 'https://map.naver.com/v5/search/경주미술관',
+  },
+  {
+    id: 'hwangridan-street',
+    name: '황리단길 & 대릉원 자유투어',
+    nameEn: 'Hwangridan-gil & Daereungwon',
+    category: '경주 핫플레이스 골목 & 고분 산책',
+    shortDescription: '천년 고도의 고즈넉한 돌담길과 트렌디한 한옥 골목, 우리 둘만의 자유시간',
+    description:
+      '황남동 포석로 일대에 전통 한옥의 고즈넉함과 젊은 감각의 트렌디한 카페·소품샵이 어우러진 경주 대표 명소 황리단길에서 부부만의 자유로운 데이트를 즐깁니다. 유네스코 세계문화유산 대릉원의 고즈넉한 고분길과 푸른 잔디 돌담길, 황남빵·경주십원빵 등 명물 먹거리 탐방, 개성 넘치는 한옥 카페에서의 차 한 잔까지 넉넉한 3시간 동안 여유롭게 만끽합니다.',
+    locationName: '경북 경주시 황남동 일대',
+    address: '경상북도 경주시 포석로 1080 (황남동 일원)',
+    roadAddress: '황리단길 메인 로드 및 대릉원 정문/후문',
+    estimatedTime: '약 3시간 소요 (12:00 ~ 15:30, 자유 중식 포함)',
+    day: 'Day 2',
+    scheduleSlot: '12:00 ~ 15:30',
+    highlights: [
+      '대릉원 천마총 고분길 산책 및 유명 목련나무 포토존 부부 스냅 사진',
+      '부부 취향대로 즐기는 자유 중식 (경주 유명 맛집 상품권 1인 3만원 상당 제공)',
+      '개성 넘치는 전통 한옥 카페, 감성 서점, 소품샵 골목 자유 투어',
+    ],
+    coupleActivity: '황리단길 한옥 골목 산책, 부부 스냅 사진 촬영, 경주 특산품 쇼핑',
+    tips: [
+      '골목 구석구석 도보 이동이 많으므로 편안한 신발을 착용하세요.',
+      '황리단길 대표 먹거리(경주 십원빵, 랑콩뜨레 베이커리, 황남샌드)를 맛보는 것을 추천합니다.',
+      '대릉원 잔디밭과 고분 사이의 돌담길은 햇볕이 잘 들어 부부 스냅 사진이 가장 화사하게 나옵니다.',
+    ],
+    tags: ['황리단길', '대릉원', '한옥마을', '고분돌담길', '자유데이트'],
+    imageUrl: '/assets/황리단길.jpg',
+    fallbackUrl: 'https://images.unsplash.com/photo-1578637387939-43c525550085?auto=format&fit=crop&w=1200&q=80',
+    mapKakaoUrl: 'https://map.kakao.com/?q=황리단길',
+    mapNaverUrl: 'https://map.naver.com/v5/search/황리단길',
+  },
+];
+
+export const TIMELINE_DATA: TimelineItem[] = [
+  // [1일차_나를 비우고 자연을 담다]
+  {
+    time: '08:00 - 09:00',
+    day: 1,
+    title: '버스 집결 및 군위 사유원 이동',
+    location: '지정 승차장 → 군위 사유원',
+    category: '이동',
+    description: '편안한 전세버스 탑승 및 출발, 1박 2일 부드럽 여정 시작',
+    highlight: '버스 집결 & 이동',
+    iconName: 'Bus',
+  },
+  {
+    time: '09:00 - 12:30',
+    day: 1,
+    title: '군위 사유원 관람 및 산책',
+    location: '군위 사유원 (思惟園)',
+    category: '프로그램',
+    description: '자연과 건축, 쉼이 하나 되는 10만 평 수목원에서 부부가 함께 거니는 힐링 산책과 사유의 시간',
+    highlight: '사유원 힐링 산책',
+    iconName: 'Trees',
+  },
+  {
+    time: '13:00 - 14:00',
+    day: 1,
+    title: '중식 (군위축협 축산물프라자)',
+    location: '군위축협 축산물프라자',
+    category: '식사',
+    description: '군위 특산 고품질 한우불고기 및 정갈한 찬으로 든든하고 맛있는 점심 식사',
+    highlight: '군위 특산 한우불고기',
+    iconName: 'Utensils',
+  },
+  {
+    time: '14:30 - 15:30',
+    day: 1,
+    title: '화본역 & 엄마아빠 옛날옛적에',
+    location: '군위 화본역 테마마을',
+    category: '프로그램',
+    description: '가장 아름다운 간이역 화본역과 추억의 옛 시절 감성을 소환하는 레트로 골목 투어 및 부부 사진 촬영',
+    highlight: '추억 소환 레트로 투어',
+    iconName: 'Camera',
+  },
+  {
+    time: '15:30 - 16:30',
+    day: 1,
+    title: '경주 힐튼호텔 이동',
+    location: '군위 → 경주 보문단지 힐튼호텔',
+    category: '이동',
+    description: '천년고도 경주 보문호반의 5성급 특급 호텔로 이동 및 체크인 준비',
+    highlight: '경주 힐튼호텔 이동',
+    iconName: 'Bus',
+  },
+  {
+    time: '18:30 - 20:30',
+    day: 1,
+    title: '부드럽 만찬 및 마술공연',
+    location: '경주 힐튼호텔 그랜드볼룸',
+    category: '이벤트',
+    description: '최고급 호텔 특선 만찬 코스와 함께 부부의 오감을 사로잡는 신비롭고 감동적인 마술 특별 공연',
+    highlight: '특선 만찬 & 마술공연',
+    iconName: 'Sparkles',
+  },
+
+  // [2일차_내면을 채우고 문화를 향유하다]
+  {
+    time: '06:30 - 09:00',
+    day: 2,
+    title: '조식 및 체크아웃',
+    location: '경주 힐튼호텔 레이크사이드 뷔페',
+    category: '식사',
+    description: '보문호수를 바라보며 즐기는 여유로운 5성급 특급 조식 뷔페 및 객실 정리 후 체크아웃',
+    highlight: '호텔 조식 & 체크아웃',
+    iconName: 'Coffee',
+  },
+  {
+    time: '09:00 - 12:00',
+    day: 2,
+    title: '반장(존중과 소통), 배우자(자기돌봄)',
+    location: '힐튼호텔 체리룸 / 미술관',
+    category: '프로그램',
+    description: '반장님을 위한 맞춤형 [존중과 소통] 워크숍 및 배우자님을 위한 힐링 테라피 [자기돌봄] 분과 프로그램',
+    highlight: '맞춤형 분과 힐링 세션',
+    iconName: 'Compass',
+  },
+  {
+    time: '12:00 - 15:30',
+    day: 2,
+    title: '황리단길 자유투어',
+    location: '경주 황리단길 & 대릉원 일원',
+    category: '프로그램',
+    description: '고즈넉한 한옥거리와 감성 카페, 이색 먹거리와 대릉원 돌담길을 부부만의 속도로 즐기는 자유 데이트',
+    highlight: '황리단길 부부 자유투어',
+    iconName: 'Camera',
+  },
+  {
+    time: '15:30 -',
+    day: 2,
+    title: '버스 집결 및 복귀',
+    location: '황리단길 지정 승차장',
+    category: '이동',
+    description: '지정 장소 버스 집결, 따뜻한 환송과 함께 각 사업장으로 안전하게 복귀',
+    highlight: '안전 복귀 및 귀가',
+    iconName: 'Bus',
+  },
+];
+
+export const FAQ_LIST: FAQItem[] = [
+  {
+    id: 1,
+    category: '신청/대상',
+    question: '부부동반이 필수인가요? 배우자가 참석하지 못할 경우는 어떻게 되나요?',
+    answer:
+      '\'부드럽(부부가 함께 더 부드럽게 성장하는 시간)\' 과정은 도레이첨단소재 현장 반장님들의 노고를 위로하고 부부간의 깊은 소통과 힐링을 위해 특별 기획된 교육 프로그램입니다.',
+  },
+  {
+    id: 2,
+    category: '신청/대상',
+    question: '교육 참석 시 근태 처리는 어떻게 되나요?',
+    answer:
+      '본 과정은 회사에서 진행하는 사내 현장 중간관리자 리더십 & 부부 힐링 연수 과정으로, 1박 2일 일정 전일 \'교육\'으로 처리됩니다. 교대 근무 반장님의 경우 소속 부서 부서장 및 인사팀과의 사전 협의하여 대근 및 휴무 조율을 진행하시기 바랍니다.',
+  },
+  {
+    id: 3,
+    category: '교통/이동',
+    question: '기타사업장에서 개별 이동하면 어디로 몇시까지 가야하나요?',
+    answer:
+      '사유원으로 가급적 11시 정도까지 도착 해 주시길 바라며 사전에 운영자에게 도착 시간을 공유 해 주십시오, 가급적 점심식사는 함께 하실 수 있도록 도착하시길 바랍니다.',
+  },
+  {
+    id: 4,
+    category: '숙소/식사',
+    question: '호텔 객실 타입과 배정은 어떻게 되나요?',
+    answer:
+      '경주 힐튼 호텔의 최고급 디럭스타입(더블 베드 또는 트윈 베드)으로 랜덤 배정되며 직원 1명당 객실 1실이 제공됩니다.',
+  },
+  {
+    id: 5,
+    category: '교통/이동',
+    question: '집결 및 이동 방법은 어떻게 되나요? 자가용 이용도 가능한가요?',
+    answer:
+      "구미지역은 '단체버스'가 제공됩니다. 개별이동(대구/군산/안성/유구/울산 사업장)의 반장님들은 유류비를 지원해 드립니다.",
+  },
+  {
+    id: 6,
+    category: '복장/기타',
+    question: '어떤 옷차림을 준비해야 하나요?',
+    answer:
+      'Day 1의 사유원과 화본역 산책, Day 2의 황리단길 투어 등 걷는 일정이 포함되어 있으므로 편안하고 가벼운 캐주얼 복장과 걷기 편한 운동화(또는 트레킹화) 착용이 필수입니다. Day 1 저녁 호텔 디너 만찬 시에는 사진 촬영을 고려하여 단정한 스마트 캐주얼을 추천드리며, 가을철 일교차를 대비한 겉옷(가디건, 경량패딩 등)을 꼭 지참해 주세요.',
+  },
+  {
+    id: 7,
+    category: '복장/기타',
+    question: '참가 확정 후 일정 변경이나 취소가 가능한가요?',
+    answer:
+      '참가 확정 후 부득이한 업무나 개인 일정으로 변경 및 취소가 필요하신 경우, 인력개발팀으로 연락 부탁드립니다.',
+  },
+];
+
+export const PACKING_ITEMS: PackingItem[] = [
+  {
+    id: 'pack-1',
+    label: '신분증 (주민등록증 또는 운전면허증)',
+    category: '필수 지참',
+    description: '호텔 체크인 및 입장권 본인 확인용 (배우자 포함)',
+  },
+  {
+    id: 'pack-2',
+    label: '편안한 운동화 또는 트레킹화',
+    category: '필수 지참',
+    description: '사유원(숲길·돌길) 및 황리단길 산책 시 필수 착용',
+  },
+  {
+    id: 'pack-3',
+    label: '따뜻한 겉옷 (경량패딩, 가디건)',
+    category: '필수 지참',
+    description: '군위 숲속 및 경주 보문호수의 아침·저녁 일교차 대비',
+  },
+  {
+    id: 'pack-4',
+    label: '개인 상비약 및 복용약',
+    category: '추천 준비물',
+    description: '소화제, 멀미약, 혈압약 등 평소 복용하시는 개인 의약품',
+  },
+  {
+    id: 'pack-5',
+    label: '디너 만찬용 스마트 캐주얼 복장',
+    category: '추천 준비물',
+    description: '힐튼 호텔 만찬 및 부부 기념사진 촬영 시 착용',
+  },
+  {
+    id: 'pack-6',
+    label: '수영복 (선택 사항)',
+    category: '추천 준비물',
+    description: '경주 힐튼 호텔 실내 수영장 이용 시 비용 안내문구 삽입 예정',
+  },
+  {
+    id: 'pack-7',
+    label: '\'요가복\' 또는 요가를 위한 편안한 복장 (선택 사항)',
+    category: '추천 준비물',
+    description: '2일차 분반교육 시 반장님들과 배우자분들 모두 요가 프로그램이 포함됩니다. 움직임이 편안한 체육복이나 신축성 있는 복장을 추천드립니다',
+  },  
+];
+
+export const CONTACT_INFO = {
+  organization: '도레이첨단소재 인사본부 인력개발팀',
+  operationTeam: '도레이첨단소재 인사본부 인력개발팀',
+  hotline: '02-3279-1124 / 02-3279-1145',
+  operatingHours: '평일 09:00 ~ 18:00 (행사 기간 중 24시간 핫라인 가동)',
+  busLocations: [
+    {
+      plant: '구미 사업장',
+      pickupPoint: '구미 시민운동장 실내체육관 앞 주차장 집결/출발',
+      departureTime: '08:00 출발',
+    },
+    {
+      plant: '군산/대구/안성/유구/울산 사업장',
+      pickupPoint: '군산, 안성, 유구 사업장의 경우 이동시간 고려하여 12시 전까지 군위 사유원으로 도착해 주세요.',
+      departureTime: '개별이동(유류대 지원)',
+    },
+    
+  ],
+};
